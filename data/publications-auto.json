@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T13:37:34.292412Z",
+  "generated_at": "2026-11-23T15:57:07.513594Z",
   "orcid": "0000-0001-8097-0573",
   "sources": {
     "OpenAlex": {
@@ -100,7 +100,7 @@
       "year": 2026,
       "title": "Transformación digital de la enseñanza universitaria. Analíticas académicas y escenarios de futuro",
       "authors": "Mario Cerezo-Pizarro",
-      "venue": "Educatio Siglo XXI",
+      "venue": "Educatio Siglo XXI, 44",
       "url": "https://revistas.um.es/educatio/article/view/704501",
       "type": "Reseña",
       "line": "l2",
@@ -187,7 +187,7 @@
       "year": 2025,
       "title": "Videojuegos en las aulas: un estudio evaluativo sobre un curso de formación en la utilización de videojuegos para el profesorado extremeño",
       "authors": "Mario Cerezo-Pizarro; Francisco Ignacio Revuelta Domínguez; Jorge Guerra Antequera",
-      "venue": "Texto Livre Linguagem e Tecnologia, 18",
+      "venue": "Texto Livre Linguagem e Tecnologia, 18, e56657",
       "url": "https://doi.org/10.1590/1983-3652.2025.56657",
       "doi": "10.1590/1983-3652.2025.56657",
       "type": "Artículo científico",
@@ -506,17 +506,6 @@
     },
     {
       "year": 2023,
-      "title": "Tabla 1.docx",
-      "authors": "Mario Cerezo-Pizarro; María Rosa Fernández Sánchez; Alain Presentación Muñoz",
-      "venue": "Figshare",
-      "url": "https://doi.org/10.6084/m9.figshare.24885012",
-      "doi": "10.6084/m9.figshare.24885012",
-      "type": "Conjunto de datos",
-      "line": "l2",
-      "source": "OpenAlex"
-    },
-    {
-      "year": 2023,
       "title": "Tabla 1. Reseñas",
       "authors": "Mario Cerezo-Pizarro; María Rosa Fernández Sánchez; Alain Presentación Muñoz",
       "venue": "Figshare",
@@ -544,6 +533,17 @@
       "venue": "Figshare",
       "url": "https://doi.org/10.6084/m9.figshare.24894171",
       "doi": "10.6084/m9.figshare.24894171",
+      "type": "Conjunto de datos",
+      "line": "l2",
+      "source": "OpenAlex"
+    },
+    {
+      "year": 2023,
+      "title": "Tabla 3. Final games",
+      "authors": "Mario Cerezo-Pizarro; María Rosa Fernández Sánchez; Alain Presentación Muñoz",
+      "venue": "Figshare",
+      "url": "https://doi.org/10.6084/m9.figshare.24885012",
+      "doi": "10.6084/m9.figshare.24885012",
       "type": "Conjunto de datos",
       "line": "l2",
       "source": "OpenAlex"
@@ -619,7 +619,7 @@
       "year": 2022,
       "title": "Educational Technology and Student Performance: A Systematic Review",
       "authors": "Jesús Valverde Berrocoso; Jesús Acevedo-Borrega; Mario Cerezo-Pizarro",
-      "venue": "Frontiers in Education, 7",
+      "venue": "Frontiers in Education, 7, 916502",
       "url": "https://doi.org/10.3389/feduc.2022.916502",
       "doi": "10.3389/feduc.2022.916502",
       "type": "Reseña",

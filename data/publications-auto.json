@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T16:57:54.837687Z",
+  "generated_at": "2026-12-14T22:35:09.232577Z",
   "orcid": "0000-0001-8097-0573",
   "sources": {
     "OpenAlex": {
       "ok": true,
-      "count": 29
+      "count": 28
     },
     "Zenodo": {
       "ok": true,
@@ -27,8 +27,8 @@
       "year": 2026,
       "title": "Area-Moreira, M., Valverde-Berrocoso, J. y Rubia-Avi, B. (coords.) Transformación digital de la enseñanza universitaria. Analíticas académicas y escenarios de futuro Barcelona: Editorial Octaedro. Colección Horizontes Universidad, 2026",
       "authors": "Mario Cerezo-Pizarro",
-      "venue": "Hispana",
-      "url": "http://hdl.handle.net/10201/218161",
+      "venue": "Educatio Siglo XXI, 44",
+      "url": "https://revistas.um.es/educatio/article/view/704501",
       "type": "Reseña",
       "line": "l2",
       "source": "OpenAlex"
@@ -134,8 +134,8 @@
       "year": 2025,
       "title": "Design and Validation of an Instrument to Evaluate Teaching Practices and Conceptions Regarding the use of Cultural Video Games in the Classroom",
       "authors": "Mario Cerezo-Pizarro; Francisco Ignacio Revuelta Domínguez; Jorge Guerra Antequera",
-      "venue": "Dialnet (Universidad de la Rioja)",
-      "url": "https://dialnet.unirioja.es/servlet/oaiart?codigo=10569919",
+      "venue": "Institutional Repository University of Extremadura (University of Extremadura), 246–272",
+      "url": "https://hdl.handle.net/10662/41533",
       "type": "Artículo científico",
       "line": "l1",
       "source": "OpenAlex"

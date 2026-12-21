@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T22:35:09.232577Z",
+  "generated_at": "2026-12-21T12:57:00.355350Z",
   "orcid": "0000-0001-8097-0573",
   "sources": {
     "OpenAlex": {
       "ok": true,
-      "count": 28
+      "count": 29
     },
     "Zenodo": {
       "ok": true,
@@ -27,7 +27,7 @@
       "year": 2026,
       "title": "Area-Moreira, M., Valverde-Berrocoso, J. y Rubia-Avi, B. (coords.) Transformación digital de la enseñanza universitaria. Analíticas académicas y escenarios de futuro Barcelona: Editorial Octaedro. Colección Horizontes Universidad, 2026",
       "authors": "Mario Cerezo-Pizarro",
-      "venue": "Educatio Siglo XXI, 44",
+      "venue": "Educatio Siglo XXI, 44(1), 309–312",
       "url": "https://revistas.um.es/educatio/article/view/704501",
       "type": "Reseña",
       "line": "l2",
@@ -167,7 +167,7 @@
       "year": 2025,
       "title": "Nuevas tecnologías aplicadas a la mejora de la práctica docente: sostenibilidad e innovación",
       "authors": "Mario Cerezo-Pizarro",
-      "venue": "Institutional Repository University of Extremadura (University of Extremadura)",
+      "venue": "Institutional Repository University of Extremadura (University of Extremadura), 337–340",
       "url": "https://hdl.handle.net/10662/41559",
       "type": "Capítulo de libro",
       "line": "l2",
@@ -179,7 +179,7 @@
       "authors": "Jesús Acevedo-Borrega; Alberto González-Fernández; Mario Cerezo-Pizarro; María José Sosa-Díaz",
       "venue": "OSF Preprints (OSF Preprints)",
       "url": "https://osf.io/ht2xn",
-      "type": "Preprint",
+      "type": "other",
       "line": "l1",
       "source": "OpenAlex"
     },
@@ -187,7 +187,7 @@
       "year": 2025,
       "title": "Videojuegos en las aulas: un estudio evaluativo sobre un curso de formación en la utilización de videojuegos para el profesorado extremeño",
       "authors": "Mario Cerezo-Pizarro; Francisco Ignacio Revuelta Domínguez; Jorge Guerra Antequera",
-      "venue": "Texto Livre Linguagem e Tecnologia, 18, e56657",
+      "venue": "Texto Livre: Linguagem e Tecnologia, 18, e56657",
       "url": "https://doi.org/10.1590/1983-3652.2025.56657",
       "doi": "10.1590/1983-3652.2025.56657",
       "type": "Artículo científico",
@@ -634,6 +634,17 @@
       "url": "https://doi.org/10.2307/j.ctv2zp4tn1.10",
       "doi": "10.2307/j.ctv2zp4tn1.10",
       "type": "Capítulo de libro",
+      "line": "l1",
+      "source": "OpenAlex"
+    },
+    {
+      "year": 2022,
+      "title": "Videojuegos culturales como herramienta de inclusión educativa. El videojuego Moss",
+      "authors": "Francisco Ignacio Revuelta Domínguez; Jorge Guerra Antequera; Mario Cerezo-Pizarro; Jairo Melo Sánchez",
+      "venue": "ReiDoCrea: Revista electrónica de investigación Docencia Creativa",
+      "url": "https://doi.org/10.30827/digibug.77645",
+      "doi": "10.30827/digibug.77645",
+      "type": "Artículo científico",
       "line": "l1",
       "source": "OpenAlex"
     },
